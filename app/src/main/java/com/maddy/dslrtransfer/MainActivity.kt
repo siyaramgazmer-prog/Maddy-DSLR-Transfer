@@ -155,7 +155,7 @@ fun GalleryScreen(openPreview: () -> Unit) {
 @Composable
 fun PreviewScreen(goTransfer: () -> Unit) {
     Header("Photo Preview", "Preview screen")
-    Box(Modifier.fillMaxWidth().weight(1f).background(Panel, RoundedCornerShape(18.dp)), contentAlignment = Alignment.Center) {
+    Box(Modifier.fillMaxWidth().height(400.dp).background(Panel, RoundedCornerShape(18.dp)), contentAlignment = Alignment.Center) {
         Icon(Icons.Default.Image, null, tint = Gold, modifier = Modifier.size(90.dp))
     }
     Spacer(Modifier.height(16.dp))
