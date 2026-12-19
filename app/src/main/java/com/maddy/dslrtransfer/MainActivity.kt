@@ -67,7 +67,7 @@ fun MaddyApp() {
                         onGallery = { screen = "Gallery" })
                     "Connect" -> ConnectScreen(connection) { connection = it }
                     "Gallery" -> GalleryScreen { screen = "Preview" }
-                    "Preview" -> PreviewScreen { screen = "Transfer" }
+                    "Preview" -> CameraScreen()
                     "Transfer" -> TransferScreen { screen = "History" }
                     "History" -> HistoryScreen()
                     "Settings" -> SettingsScreen()
