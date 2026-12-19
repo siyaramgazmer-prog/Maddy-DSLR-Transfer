@@ -48,7 +48,7 @@ class CanonPtpIp(private val context: Context) {
     private lateinit var cmdIn: DataInputStream
     private var txId = 0
     private var sessionId = 0
-    private var host = "192.168.1.1"
+    private var host = "192.168.1.8"
 
     // Camera ke Wi-Fi se connect karta hai aur PTP/IP session khulta hai
     suspend fun connect() {
@@ -162,7 +162,7 @@ class CanonPtpIp(private val context: Context) {
         val gw = lp?.routes?.firstNotNullOfOrNull { route ->
             (route.gateway as? Inet4Address)?.hostAddress?.takeIf { it != "0.0.0.0" }
         }
-        return gw ?: "192.168.1.1"
+        return "192.168.1.8"
     }
 
     private fun getHandles(parent: Int): IntArray {
