@@ -65,7 +65,7 @@ fun MaddyApp() {
                     "Home" -> HomeScreen(connection,
                         onConnect = { screen = "Connect" },
                         onGallery = { screen = "Gallery" })
-                    "Connect" -> ConnectScreen(connection) { connection = it }
+                    "Connect" -> CameraScreen()
                     "Gallery" -> GalleryScreen { screen = "Preview" }
                     "Preview" -> CameraScreen()
                     "Transfer" -> TransferScreen { screen = "History" }
